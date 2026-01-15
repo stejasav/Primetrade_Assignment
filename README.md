@@ -45,7 +45,7 @@ assignment-Primetrade/
 ## 1️⃣ Clone the repository
 
 ```bash
-git clone <YOUR_REPO_URL>
+git clone https://github.com/stejasav/Primetrade_Assignment
 cd assignment-Primetrade
 ```
 
